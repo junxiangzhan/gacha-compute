@@ -6,7 +6,12 @@ license = "MIT OR Apache-2.0"
 authors = ["Jun-Xiang Zhan"]
 
 [lib]
+name = "gacha"
 crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "gacha_cli"
+path = "src/main.rs"
 
 [dependencies]
 malachite = "0.9.1"
